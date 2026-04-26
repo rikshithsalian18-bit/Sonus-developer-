@@ -1,0 +1,6 @@
+{
+  "name": "Sonus",
+  "description": "A high-performance AI agent playground for emergent workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Chat", "Agent Workflows"]
+}
